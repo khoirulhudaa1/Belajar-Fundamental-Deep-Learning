@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+google-play-scraper
+joblib
+nbformat
+nbclient
